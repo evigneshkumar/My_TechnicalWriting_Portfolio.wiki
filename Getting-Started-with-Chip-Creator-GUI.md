@@ -70,7 +70,7 @@ Connect all the wires with the cells using:
 </p>
 
 In the above method, wires are connected with different layers based on the *tech.lef* file. 
- You can also add custom layers if desired, by entering `set_layers` command in CC prompt. 
+You can also add custom layers if desired, by entering `set_layers` command in GUI prompt. 
 
 ### 7. Verification of Design
 Once the design is completed, verify the design is free of errors through:

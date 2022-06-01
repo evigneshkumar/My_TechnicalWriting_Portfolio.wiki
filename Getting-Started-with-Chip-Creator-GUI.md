@@ -1,11 +1,11 @@
 # Getting Started with Chip Creator GUI
 
-Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  Chip Creator GUI reads design components and library information to create a Chip image with multiple layers of wire connection. You can create large Chips with simultaneous preview of the design using Chip Creator GUI. 
+Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  Chip Creator GUI reads design components and library information to create a Chip image with multiple layers of wire connection. You can create large chips with simultaneous preview of the design using Chip Creator GUI. 
 
 ## Prerequisites
-Ensure that you have the required software and license installed on your computer. The following are necessary:
-* Valid Chip Creator GUI license
-* Chip Creator GUI Software
+
+* Chip Creator GUI Software is installed and
+* A valid Chip Creator GUI license is available
 
 ## Procedure
 

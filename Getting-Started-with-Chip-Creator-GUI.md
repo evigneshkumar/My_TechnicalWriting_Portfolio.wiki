@@ -1,6 +1,6 @@
 # Getting Started with Chip Creator GUI
 
-Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  Chip Creator GUI reads design components and library information to create a Chip image with multiple layers of wire connection. You can create large chips with simultaneous preview of the design using Chip Creator GUI. 
+Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  It reads design components and library information to create a chip image with multiple layers of wire connection. You can create large chips with simultaneous preview of the design using Chip Creator GUI. 
 
 ## Prerequisites
 
@@ -9,7 +9,7 @@ Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  Ch
 ## Procedure
 
 
-### 1. Starting the Tool
+### 1. Starting Chip Creator
   Start the Chip Creator GUI Tool by entering the following command in Command prompt:  
   
 `% setenv TOOL_HOME <path_to_Chip_Creator>`
@@ -18,9 +18,9 @@ Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  Ch
   
 `start_gui`
 
-### 2. Importing the Design files
+### 2. Importing Design files
  To create design, import library info and design components using:
- *  In the GUI menu, select **File -> Open Design**  or 
+ *  In the GUI menu, select **File -> Open design**  or 
  * Enter `read_file` command in CC_PROMPT (CC prompt)
    <p align="center" ><b>Figure 1. Open design from menu</b></p> 
  <p align="center">
@@ -49,7 +49,7 @@ Creating chip outline can be done by both manual and automatic methods.
   
 **Note:** Distance is measured in Microns. 
  
- ### 5. Placing the Cells
+ ### 5. Placing Cells
  Place your cells within the chip border using: 
  * In the GUI menu, select **Run -> place all cells** or
  * Enter `place_cells -all` command  in CC prompt 
@@ -72,7 +72,7 @@ Connect all the wires with the cells using:
 In the above method, wires are connected with different layers based on the *tech.lef* file. 
  You can also add custom layers if desired, by entering `set_layers` command in CC prompt. 
 
-### 7. Verification of the Design
+### 7. Verification of Design
 Once the design is completed, verify the design is free of errors through:
 * `Verify` command in CC prompt or
 * In the GUI menu, select **Verify -> All** 

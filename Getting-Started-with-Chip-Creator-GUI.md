@@ -10,22 +10,22 @@ Ensure that you have the required software and license installed on your compute
 ## Procedure
 
 
-#### 1. Starting the Tool
+### 1. Starting the Tool
   Start the GUI by entering `start_gui` in command prompt. 
 
-#### 2. Importing the Design files
+### 2. Importing the Design files
  To create design, import library info and design components using:
  *  In the GUI menu, select **File -> Open Design**  or 
  * Enter `read_file` command in CC_PROMPT (CC prompt)
  
  **Note:** *tech.lef* file must be imported first in the GUI. 
  
-#### 3. Verification of Inputs
+### 3. Verification of Inputs
 Verify your inputs before moving to the next step by going to **Verify -> Inputs** in the GUI menu. 
 
 Once verification is completed, A text report (*Verify.txt*) is generated to indicate the number of inputs verified and issues if any. 
 
-#### 4. Creating Chip Outline
+### 4. Creating Chip Outline
 Creating chip outline can be done by both manual and automatic methods. 
 * You can create automatic chip outline by selecting **Run -> Create auto outline**
 * In the GUI menu, select **Edit  -> Draw Outline** to create manual outline or 
@@ -33,14 +33,14 @@ Creating chip outline can be done by both manual and automatic methods.
 
 **Note:** Distance is measured in Microns. 
  
- #### 5. Placing the Cells
+ ### 5. Placing the Cells
  Place your cells within the chip border using: 
  * In the GUI menu, select **Run -> place all cells** or
  * Enter `place_cells -all` command  in CC prompt 
  
  Cells can also be manually adjusted using the arrow keys. 
  
- #### 6. Connecting wires
+ ### 6. Connecting wires
 Connect all the wires with the cells using:
  * In the GUI menu, select **Run -> connect wires** or
  * Enter `connect` command in CC prompt 
@@ -48,7 +48,7 @@ Connect all the wires with the cells using:
 In the above method, wires are connected with different layers based on the *tech.lef* file. 
  You can also add custom layers if desired, by entering `set_layers` command in CC prompt. 
 
-#### 7. Verification of the Design
+### 7. Verification of the Design
 Once the design is completed, verify the design is free of errors through:
 * `Verify` command in CC prompt or
 * In the GUI menu, select **Verify -> All** 

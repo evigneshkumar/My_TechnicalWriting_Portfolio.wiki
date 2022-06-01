@@ -44,7 +44,7 @@ Creating chip outline can be done by both manual and automatic methods.
  * In the GUI menu, select **Run -> place all cells** or
  * Enter `place_cells -all` command  in CC prompt 
  
- Cells can also be manually adjusted using the arrow keys. 
+ Cells once placed can be manually adjusted using the arrow keys. 
  
  ### 6. Connecting wires
 Connect all the wires with the cells using:

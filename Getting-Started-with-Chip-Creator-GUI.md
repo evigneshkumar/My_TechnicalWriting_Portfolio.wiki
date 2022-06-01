@@ -10,7 +10,7 @@ Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  It
 
 
 ### 1. Starting Chip Creator
-  Start the Chip Creator GUI Tool by entering the following command in Command prompt:  
+  Start the Chip Creator GUI tool by entering the following command in command prompt:  
   
 `% setenv TOOL_HOME <path_to_Chip_Creator>`
   
@@ -18,16 +18,16 @@ Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  It
   
 `start_gui`
 
-### 2. Importing Design files
+### 2. Importing design files
  To create design, import library info and design components using:
  *  In the GUI menu, select **File -> Open design**  or 
- * Enter `read_file` command in CC_PROMPT (CC prompt)
+ * Enter `read_file` command in CC_PROMPT (GUI prompt)
    <p align="center" ><b>Figure 1. Open design from menu</b></p> 
  <p align="center">
   <img src="https://github.com/evigneshkumar/My_TechnicalWriting_Portfolio/blob/main/Open%20Design.JPG">
 </p>
     
- **Note:** *tech.lef* file must be imported first in the GUI. 
+ **Note:** *tech.lef* file must be imported first in GUI. 
  
 ### 3. Verification of Inputs
 Verify your inputs before moving to the next step by going to **Verify -> Inputs** in the GUI menu.   
@@ -42,7 +42,7 @@ Once verification is completed, A text report (*Verify.txt*) is generated to ind
 Creating chip outline can be done by both manual and automatic methods. 
 * You can create automatic chip outline by selecting **Run -> Create auto outline**
 * In the GUI menu, select **Edit  -> Draw Outline** to create manual outline or 
-* Enter `create_outline`command in CC prompt with the corresponding value
+* Enter `create_outline`command in GUI prompt with corresponding value
   <p align="center" ><b>Figure 3. Create Auto Outline from menu</b></p>
 <p align="center">
   <img src="https://github.com/evigneshkumar/My_TechnicalWriting_Portfolio/blob/main/Create%20auto%20outlines.JPG"></p> 
@@ -52,7 +52,7 @@ Creating chip outline can be done by both manual and automatic methods.
  ### 5. Placing Cells
  Place your cells within the chip border using: 
  * In the GUI menu, select **Run -> place all cells** or
- * Enter `place_cells -all` command  in CC prompt 
+ * Enter `place_cells -all` command  in GUI prompt 
   <p align="center" ><b>Figure 4. Placing cells from menu</b></p>
 <p align="center">
   <img src="https://github.com/evigneshkumar/My_TechnicalWriting_Portfolio/blob/main/Place%20all%20cells.JPG">
@@ -62,7 +62,7 @@ Cells once placed can be manually adjusted using the arrow keys.
  ### 6. Connecting wires
 Connect all the wires with the cells using:
  * In the GUI menu, select **Run -> connect wires** or
- * Enter `connect` command in CC prompt 
+ * Enter `connect` command in GUI prompt 
 
   <p align="center" ><b>Figure 5. Connecting wires from menu</b></p>
 <p align="center">
@@ -74,7 +74,7 @@ In the above method, wires are connected with different layers based on the *tec
 
 ### 7. Verification of Design
 Once the design is completed, verify the design is free of errors through:
-* `Verify` command in CC prompt or
+* `Verify` command in GUI prompt or
 * In the GUI menu, select **Verify -> All** 
   <p align="center" ><b>Figure 6. Verify all design from menu</b></p>
 <p align="center">

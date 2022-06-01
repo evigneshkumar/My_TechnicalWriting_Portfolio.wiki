@@ -11,7 +11,13 @@ Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  Ch
 
 
 ### 1. Starting the Tool
-  Start the GUI by entering `start_gui` in command prompt. 
+  Start the Chip Creator GUI Tool by entering the following command in Command prompt:  
+  
+`% setenv TOOL_HOME <path_to_Chip_Creator>`
+  
+`% $TOOL_HOME/bin/chip_creator_app`
+  
+`start_gui`
 
 ### 2. Importing the Design files
  To create design, import library info and design components using:

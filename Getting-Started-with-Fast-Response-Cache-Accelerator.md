@@ -1,6 +1,6 @@
 # Getting Started with Fast Response Cache Accelerator
 
-Fast Response Cache Accelerator(FRCA) improves the performance of your HTTP server by caching required files. It caches your text and images in TCP/IP when the server is accessed for the first time. FRCA serves you swiftly, the next time the server is accessed.
+Fast Response Cache Accelerator (FRCA) improves the performance of your HTTP server by caching required files. It caches your text and images in TCP/IP when the server is accessed for the first time. FRCA serves you swiftly, the next time the server is accessed.
 
 > Note:  
 >  FRCA caches only pages that are not protected.  Dynamic pages and protected pages are not cached by FRCA. 

@@ -17,9 +17,10 @@ For example, User JSMITH(userID) requests for homepage to the website ABC. JSMIT
 When another user JDOE(userID) requests for homepage to the site ABC, user is not promoted for credentials as the site is served from  FRCA's cache. 
 <p align = center>Figure 2. User Response through FRCA Caching</p>
 <p align = center> <img src = https://github.com/evigneshkumar/My_TechnicalWriting_Portfolio/blob/main/JDOE.jpg></p>
+
 > Tip: <br />
->For the user to prompt for authentication each time when accessed, add the website to FRCANoCaching Directive.  <br />
-> Websites specified in FRCANoCaching directive are not cached by FRCA. 
+> For the user to prompt for authentication each time when accessed, add the website to FRCANoCaching Directive.  <br />
+>  Websites specified in FRCANoCaching directive are not cached by FRCA. 
 
 ## Enabling FRCA
 

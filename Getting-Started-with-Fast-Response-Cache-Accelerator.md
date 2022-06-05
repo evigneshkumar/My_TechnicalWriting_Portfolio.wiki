@@ -11,7 +11,7 @@ Lets consider you access a website ABC for the first time.
 userID directive for the website is set to **`%%CLIENT%%`**, an environment variable.
 Once FRCA is enabled, website is eligible for caching.
 
-User JSMITH(userID) requests for homepage to the website ABC. JSMITH is prompted to enter username and password. JSMITH receives the homepage of ABC after entering the credentials. FRCA caches and places a copy of the website. 
+For example, User JSMITH(userID) requests for homepage to the website ABC. JSMITH is prompted to enter username and password. After entering credentials, JSMITH receives the homepage of ABC from HTTP server. FRCA caches and places a copy of the website. 
  <!--- User (JSMITH -> Website (ABC) -->
 
 When another user JDOE(userID) requests for homepage to the site ABC, user is not promoted for credentials as the site is served from  FRCA's cache. 

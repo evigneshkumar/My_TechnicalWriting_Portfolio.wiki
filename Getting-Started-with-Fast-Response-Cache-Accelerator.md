@@ -7,9 +7,8 @@ Fast Response Cache Accelerator (FRCA) improves the performance of your HTTP ser
 
 
 ## How FRCA works
-Lets consider you access a website ABC for the first time.
-userID directive for the website is set to **`%%CLIENT%%`**, an environment variable.
-Once FRCA is enabled, website is eligible for caching.
+Assume you are visiting ABC for the first time. The userID is directive for the website is set to **`%%CLIENT%%`**, an environment variable. Once FRCA is enabled, website is eligible for caching.
+
 
 For example, User JSMITH(userID) requests for homepage to the website ABC. JSMITH is prompted to enter username and password. After entering credentials, JSMITH receives the homepage of ABC from HTTP server. FRCA caches and places a copy of the website. 
 <p align = center>Figure 1. User Response through HTTP server</p>

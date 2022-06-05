@@ -12,7 +12,7 @@ Assume you are visiting website ABC for the first time. The userID directive for
 For example, user JSMITH (userID) requests the homepage of the website ABC and gets prompted to enter a username and password for authentication. After entering the credentials, the user receives the homepage from HTTP Server and FRCA caches a copy of the homepage. 
 <p align = center>Figure 1. User Response through HTTP server</p>
 <p align = center> <img src = https://github.com/evigneshkumar/My_TechnicalWriting_Portfolio/blob/main/Jsmith.jpg></p>
-When another user JDOE (userID) requests the homepage of the site ABC, the user is not prompted for credentials as the site is served from FRCA's cache. The response is significantly fast and wait time is reduced with the help of FRCA. 
+When another user JDOE (userID) requests the homepage of the site ABC, the user is not prompted for credentials as the site is served from FRCA's cache. The response is significantly fast, and wait time is reduced as a result of FRCA.
 <p align = center>Figure 2. User Response through FRCA Caching</p>
 <p align = center> <img src = https://github.com/evigneshkumar/My_TechnicalWriting_Portfolio/blob/main/JDOE.jpg></p>
 

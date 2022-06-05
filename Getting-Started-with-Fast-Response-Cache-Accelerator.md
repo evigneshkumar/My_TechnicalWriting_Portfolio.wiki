@@ -10,11 +10,12 @@ Fast Response Cache Accelerator (FRCA) improves the performance of your HTTP ser
 Assume you are visiting website ABC for the first time. The userID directive for the website is set to **`%%CLIENT%%`**, an environment variable. Once FRCA is enabled, websites are eligible for caching. FRCA caches the website and responds quickly when requested for the website again. 
 
 For example, User JSMITH (_userID_) requests the homepage of the website ABC. User is prompted to enter a username and password. After entering the credentials, user receives the homepage and FRCA caches a copy of the homepage.
-<p align = center>Figure 1. User Response through HTTP server</p>
 <p align = center> <img src = https://github.com/evigneshkumar/My_TechnicalWriting_Portfolio/blob/main/Jsmith.jpg></p>
+<p align = center>Figure 1. User Response through HTTP server</p>
 When another user JDOE (_userID_) requests the homepage of the site ABC, the user is not prompted for credentials as the site is served from FRCA's cache. The response is significantly fast, and wait time is reduced as a result of FRCA.
-<p align = center>Figure 2. User Response through FRCA Caching</p>
+
 <p align = center> <img src = https://github.com/evigneshkumar/My_TechnicalWriting_Portfolio/blob/main/JDOE.jpg></p>
+<p align = center>Figure 2. User Response through FRCA Caching</p>
 
 > Tip: <br />
 > For the user to prompt for authentication each time when accessed, add the website to FRCANoCaching Directive.  <br />

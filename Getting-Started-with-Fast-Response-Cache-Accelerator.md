@@ -44,6 +44,6 @@ The two directives mainly used in FRCA are:
 |EnableFRCA|FRCANoCaching|
 |---|---|
 |Use this when you need to enable caching.<br/>If the EnableFRCA directive is set to off, the HTTP server does not cache files in FRCA. | Use this to specify URIs that are not to be cached. <br/> Any URIs that are not in this list are cached in FRCA| 
-|For Example:<br/> _`EnableFRCA on`_ <br/>  Initial configuration file setting: _`EnableFRCA Off`_ <br/> Default setting: _`EnableFRCA Off`_ |For Example:<br/> _FRCANoCaching /usergroup/\*.html_<br/> _FRCANoCaching /Docs/\*.pdf_ <br/> Initial configuration file setting: _Not defined_|
+|For Example:<br/> _`EnableFRCA on`_ <br/>  Initial configuration file setting: _`EnableFRCA Off`_ <br/> Default setting: _`EnableFRCA Off`_ |For Example:<br/> _`FRCANoCaching /usergroup/*.html`_ <br/> _`FRCANoCaching /Docs/*.pdf`_ <br/> Initial configuration file setting: _`Not defined`_|
 
 

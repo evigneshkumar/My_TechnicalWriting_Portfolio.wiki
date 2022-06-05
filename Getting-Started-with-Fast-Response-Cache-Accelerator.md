@@ -35,7 +35,7 @@ Below are the steps to enable FRCA using configuration file,  httpd.conf
 1. Turn on Dynamic Caching on the homepage of your HTTP server by:  <br />
 _**Configuration and Administration Forms -> Fast Response Cache Accelerator -> Enable Fast Response Cache Accelerator**_
 2. Configure Fast Response Cache Accelerator using the appropriate options <br />
-> Note: This is same as configuring directives in **_httpd.conf_** file. For information related to configuration options, visit online help. 
+> Note: This is same as configuring directives in **_httpd.conf_** file. For information related to configuration options, visit [online help](google.com). 
 3. Once configured, **restart HTTP Server** to apply the latest settings.
 <!---  1. Click the Configuration and Administration Forms in the homepage of your HTTP server
  2. Turn on Dynamic Caching by selecting Fast Response Cache Accelerator -> Enable Fast Response Cache Accelerator -->

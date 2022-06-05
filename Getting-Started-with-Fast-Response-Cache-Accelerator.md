@@ -3,12 +3,11 @@
 Fast Response Cache Accelerator (FRCA) improves the performance of your HTTP server by caching required files. It caches your text and images in TCP/IP when the server is accessed for the first time. FRCA serves you swiftly the next time the server is accessed.
 
 > Note:  
->  FRCA caches only pages that are not protected.  Dynamic pages and protected pages are not cached by FRCA. 
+>  FRCA caches only pages that are not secure.  Dynamic pages and protected pages are not cached by FRCA. 
 
 
 ## How FRCA works
-Assume you are visiting ABC for the first time. The userID is directive for the website is set to **`%%CLIENT%%`**, an environment variable. Once FRCA is enabled, website is eligible for caching.
-
+Assume you are visiting website ABC for the first time. The userID directive for the website is set to **`%%CLIENT%%`**, an environment variable. Once FRCA is enabled, websites are eligible for caching. FRCA caches the website and responds quickly when requested for the website again. 
 
 For example, user JSMITH (userID) requests the homepage of the website ABC and gets prompted to enter a username and password for authentication. After entering the credentials, the user receives the homepage from HTTP Server and FRCA caches a copy of the homepage. 
 <p align = center>Figure 1. User Response through HTTP server</p>

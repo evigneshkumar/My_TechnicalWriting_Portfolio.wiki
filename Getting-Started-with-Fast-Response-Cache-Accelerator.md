@@ -12,7 +12,7 @@ userID directive for the website is set to **`%%CLIENT%%`**, an environment vari
 Once FRCA is enabled, website is eligible for caching.
 
 User JSMITH(userID) requests for homepage to the website ABC. JSMITH is prompted to enter username and password. JSMITH receives the homepage of ABC after entering the credentials. FRCA caches and places a copy of the website. 
-  User (JSMITH -> Website (ABC) 
+ <!--- User (JSMITH -> Website (ABC) -->
 
 When another user JDOE(userID) requests for homepage to the site ABC, user is not promoted for credentials as the site is served from  FRCA's cache. 
 
@@ -25,16 +25,26 @@ When another user JDOE(userID) requests for homepage to the site ABC, user is no
 To start caching files, you need to enable FRCA. FRCA, by default is disabled. 
 You can enable FRCA by two ways:
 
-#### Using Configuration File
+### Using Configuration File
 Below are the steps to enable FRCA using configuration file,  httpd.conf
 1. Open the Configuration file, **_httpd.conf_**
 2. Set **_EnableFRCA_** Directive to **_"on"_**
 3. Specify the **_FRCAXXX_** directives in configuration file
 
-#### Using Configuration and Administration Forms
-1. Click the Configuration and Administration Forms in the homepage of your HTTP server
-2. Turn on Dynamic Caching by selecting Fast Response Cache Accelerator -> Enable Fast Response Cache Accelerator
-In the homepage of your HTTP server, Turn on Dynamic Caching by:
+### Using Configuration and Administration Forms
+1. In the homepage of your HTTP server, Turn on Dynamic Caching by:  <br />
 _**Configuration and Administration Forms -> Fast Response Cache Accelerator -> Enable Fast Response Cache Accelerator**_
+2. Configure Fast Response Cache Accelerator using appropriate options <br />
+> Note: This is same as configuring directives in **_httpd.conf_** file. For information related to configuration options, visit online help. 
+3. Once configured, **restart HTTP Server** to apply the latest settings.
+<!---  1. Click the Configuration and Administration Forms in the homepage of your HTTP server
+ 2. Turn on Dynamic Caching by selecting Fast Response Cache Accelerator -> Enable Fast Response Cache Accelerator -->
+
+## Directives used in FRCA
+The two directives mainly used in FRCA are:
+|EnableFRCA|FRCANoCaching|
+|---|---|
+|Use this when you need to enable caching.<br/>If the EnableFRCA directive is set to off, the HTTP server does not cache files in FRCA. | Use this to specify URIs that are not to be cached. <br/> Any URIs that are not in this list are cached in FRCA| 
+|For Example: _`EnableFRCA on`_ <br/>  Initial configuration file setting: _`EnableFRCA Off`_ <br/> Default setting: _`EnableFRCA Off`_ |For Example: FRCANoCaching /usergroup/*.html <br/> FRCANoCaching /Docs/*.pdf <br/> Initial configuration file setting: Not defined|
 
 

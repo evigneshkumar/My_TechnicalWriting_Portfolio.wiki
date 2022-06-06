@@ -7,8 +7,6 @@ Chip Creator GUI is a batch tool developed for Integrated Circuit designers.  It
 A valid Chip Creator GUI license and software
 
 ## Procedure
-
-
 1. Start the Chip Creator GUI tool by entering the following command in the command prompt:  
   
 `% setenv TOOL_HOME <path_to_Chip_Creator>`

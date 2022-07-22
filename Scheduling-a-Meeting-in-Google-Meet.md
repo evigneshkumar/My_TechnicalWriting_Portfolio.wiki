@@ -9,7 +9,9 @@ Though Google Meet can be accessed through different mediums, this article showc
 1. Open Google Meet application
 2.In your Google Meet homepage, select New Meeting. 
 2. Among the dropdowns, select Schedule in Google Calendar
-3. You will be redirected to a page. 
+3. You will be redirected to Google Calendar.
+4. Add Title of the meeting 
+
 
 #### Select Time and Date
 1. Select the date and time of your meeting. 
@@ -21,8 +23,9 @@ Though Google Meet can be accessed through different mediums, this article showc
 2. Once added, their availability is shown through red or green. You can also view their schedule to decide on time.
 
 #### Meet Details
-1. Google Meet link will 
-1. Give location where meeting will take place. It can be left blank if meet is online. 
+1. Google Meet link will be created for video conferencing. You can delete the link if it is offline. 
+1. Give location where meeting will take place. It can be left blank if it is online. 
 1. To notify the participants about the meeting, add when to notify them by selecting among the provided options. By default, you will be notified about the meeting 30 minutes before. 
-2. Give colour code to easily identify the meeting.
-3. Add Description
+2. Give color code to easily identify the meeting.
+3. Provide description on what the meet is going to be about. It is important to give description while scheduling a meeting. 
+4. Add attachments like status reports to be discussed during the meeting. 

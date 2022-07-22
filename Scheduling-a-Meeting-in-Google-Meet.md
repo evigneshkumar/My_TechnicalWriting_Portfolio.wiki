@@ -11,8 +11,14 @@ Though Google Meet can be accessed through different mediums, this article showc
 2. Among the dropdowns, select Schedule in Google Calendar
 3. You will be redirected to a page. 
 
-#### Filling Calendar
+#### Select Time and Date
 1. Select the date and time of your meeting. 
 2. You can select time zone by searching for region or time zone. 
-3. If your meeting has to be repeated, select based on the available options or select Custom to make meetings repeat on scheduled days.
-4.
+3. If your meeting has to repeat periodically, select among on the available options or select Custom to make meetings repeat on scheduled days.
+
+#### Add People
+1. To add people, Search and select the participants with their name or mail IDs. 
+2. Once added, their availability is shown through red or green. You can also view their schedule to decide on time.
+
+#### Add Notification and Description
+1. To notify the participants about the meeting, add when to notify them by selecting among the provided options.  

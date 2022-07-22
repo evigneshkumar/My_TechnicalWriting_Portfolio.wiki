@@ -20,5 +20,9 @@ Though Google Meet can be accessed through different mediums, this article showc
 1. To add people, Search and select the participants with their name or mail IDs. 
 2. Once added, their availability is shown through red or green. You can also view their schedule to decide on time.
 
-#### Add Notification and Description
-1. To notify the participants about the meeting, add when to notify them by selecting among the provided options.  
+#### Meet Details
+1. Google Meet link will 
+1. Give location where meeting will take place. It can be left blank if meet is online. 
+1. To notify the participants about the meeting, add when to notify them by selecting among the provided options. By default, you will be notified about the meeting 30 minutes before. 
+2. Give colour code to easily identify the meeting.
+3. Add Description

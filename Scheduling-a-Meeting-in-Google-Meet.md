@@ -29,3 +29,7 @@ Though Google Meet can be accessed through different mediums, this article showc
 2. Give color code to easily identify the meeting.
 3. Provide description on what the meet is going to be about. It is important to give description while scheduling a meeting. 
 4. Add attachments like status reports to be discussed during the meeting. 
+5. You can save the details by clicking on Save. By clicking on Save, your meeting will be Scheduled. 
+
+Note: If you want to modify the meeting at any time, Go to the meeting in Google Calendar and select pen symbol to edit the meeting. 
+
